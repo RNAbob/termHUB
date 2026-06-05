@@ -104,10 +104,10 @@ def libstatcalc(wig, anchor, anchor2):
                 ))
             d['ID'].append(i)
             if sum(termval) == 0:
-                d['StdDev'].append(np.NaN)
+                d['StdDev'].append(np.nan)
                 d['mode'].append(0)
-                d['mean'].append(np.NaN)
-                d['median'].append(np.NaN)
+                d['mean'].append(np.nan)
+                d['median'].append(np.nan)
             else:
                 d['mode'].append(stat.mode(dh))
                 d['StdDev'].append(np.std(dh))
