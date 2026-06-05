@@ -17,6 +17,8 @@ Directory containing data files required to run notebooks and scripts in this re
 - cc_rend_peaks.bed: 3'-end mapped peaks from Rend seq in C. crescentus.
 - hu_thresh_preds.bed and hub_thresh_preds.bed: .bed format (chrom_name, start, end, col_4, col_5, strand) files of C. crescentus terminator predictions in regions passing Rend seq peak-calling read density cut-off for HUtermfinder and HUBtermfinder.
 - hu_cc_distances_rend.bed and hub_cc_distances_rend.bed: modified .bed format ((chrom_name, start, end, col_4, col_5, strand) for prediction, (chrom_name, start, end, col_4, col_5, strand) for nearest peak, distance between prediction and peak) of predictions and nearest neighbor peak.
+- Bsu_Eco_endo_library.xlsx: table of terminator ID (used in template .fasta), upstream gene name, and template sequence for endogenous terminators.
+- WT_3end-f,-r.wig and 4exo_3end-f,-r.wig: 3'-end mapped read counts for WT and 4exo B. subtilis (from PMID:39883015)
 
 ## mutation_analysis
 
