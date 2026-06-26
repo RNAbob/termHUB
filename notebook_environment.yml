@@ -1,0 +1,22 @@
+name: rna_env
+channels:
+  - defaults
+  - https://repo.anaconda.com/pkgs/main
+  - https://repo.anaconda.com/pkgs/r
+dependencies:
+  - python=3.11
+  - xgboost
+  - pandas
+  - biopython
+  - scikit-learn
+  - matplotlib
+  - numpy
+  - scipy
+  - seaborn
+  - viennarna
+  - spyder-kernels=3.1
+  - openpyxl
+  - hdbscan
+  - logomaker
+  - jupyter
+prefix: /opt/anaconda3/envs/rna_env

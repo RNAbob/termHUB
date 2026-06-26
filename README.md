@@ -4,7 +4,7 @@ This repository contains custom code and files associated with the manuscript "T
 
 Running the notebooks in mutation_analysis, decision_tree_models, and HUBfinder/mapping_results (without making additional modifications) will depend on the files in Data_reference_files and require that the file structure be maintained, so please clone the entire repository.
 
-Additional code not deposited here will be provided upon reasonable request to the corresponding author, Dr. Gene-Wei Li (gwli@mit).
+Additional requests can be made to the corresponding author, Dr. Gene-Wei Li (gwli@mit).
 
 ## Data_reference_files
 
@@ -31,3 +31,13 @@ Directory of notebooks, python and shell scripts for feature extraction and deci
 ## HUBfinder
 
 Directory of notebooks, python and shell scripts for genome-wide prediction of intrinsic terminators with HUBtermfinder and evaluation of predictions. See README file in directory for more information.
+
+## Python dependencies
+
+Dependencies for jupyter notebooks are compiled in notebook_environment.yml. Dependencies for terminator feature extraction and HUBfinder predictions are compiled in environment.yml in the decision_tree_models directory.
+
+## Running the Notebooks
+
+1. 'conda env create -f notebook_environment.yml'
+2. 'conda activate rna_env
+3. 'jupyter notebook'

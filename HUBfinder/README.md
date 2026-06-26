@@ -2,6 +2,7 @@
 
 ## Predicting terminators
 - Use term_finder_plus.sh and term_finder_minus.sh to run HUBfinder on the plus and minus strand on all chromosomes/plasmids of a given bacterial genome. These shell scripts use term_finder.py and its wrapper script term_finder_wrap.py. Setting up the conda environment rnaenv (see README in decision_tree_models) is required to run.
+- It is recommended to run term_finder_wrap.py on a cluster with the slurm commands sbatch term_finder_plus.sh and term_finder_minus.sh.
 - .pkl files of HU and HUB decision tree TE prediction models are included.
 - HUBfinder outputs .bedgraphs of predicted terminator strength at every site in the genome and .beds of the location and total TE of predicted terminators. These files are output to the results folder in this directory.
 
