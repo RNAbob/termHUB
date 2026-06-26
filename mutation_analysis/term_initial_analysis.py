@@ -98,7 +98,7 @@ def libstatcalc(wig, anchor, anchor2):
         sub_df = df.loc[i].set_index('position')
         total = sub_df['value'].tolist()
         termval = sub_df.loc[range(anchor - 9, anchor + 10), 'value'].tolist()
-        if sum(total) > 50:
+        if sum(total) > 0:
             dh = list(chain.from_iterable(
                 [v] * int(c) for v, c in zip(range(-9, 10), termval) if int(c) > 0
                 ))
