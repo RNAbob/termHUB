@@ -17,7 +17,7 @@ def libnormcluster(wig, anchor, output):
     df = pd.read_csv(
         wig,
         comment='#',
-        delim_whitespace=True,
+        sep='\s+',
         header=None,
         skiprows=2,
         names=['term','position', 'value']
@@ -83,7 +83,7 @@ def libstatcalc(wig, anchor, anchor2):
     df = pd.read_csv(
         wig,
         comment='#',
-        delim_whitespace=True,
+        sep='\s+',
         header=None,
         skiprows=2,
         names=['term','position', 'value']

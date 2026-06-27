@@ -14,16 +14,16 @@ conda activate rnaenv
 python -c "import sys; import RNA; print('Python:', sys.executable); print('RNA:', RNA.__file__)"
 
 srun --ntasks 1 python term_finder_wrap.py \
-    --fasta genome.fna \
+    --fasta caulo.fasta \
     --window_size 70 \
     --upstream 11 \
     --step 1 \
     --n_jobs 12 \
-    --output-dir ../HUBfinder/results \
+    --output-dir ./results \
     --fold \
     --window_size_TE 4 \
     --threshold 0.4 \
-    --model term_model_boost.pkl \
+    --model term_model_boost_HUB.pkl \
     --strand plus \
     --label hub 
 

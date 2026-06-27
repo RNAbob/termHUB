@@ -16,7 +16,7 @@ python -c "import sys; import RNA; print('Python:', sys.executable); print('RNA:
 module load bedtools
 
 # Use absolute paths
-INPUT_DIR="../results"
+INPUT_DIR="../../Data_reference_files"
 
 # Loop through specific file types
 for file in "$INPUT_DIR"/*.gff; do

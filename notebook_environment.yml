@@ -1,8 +1,8 @@
-name: rna_env
+name: rna_env_notebook
 channels:
+  - conda-forge
+  - bioconda
   - defaults
-  - https://repo.anaconda.com/pkgs/main
-  - https://repo.anaconda.com/pkgs/r
 dependencies:
   - python=3.11
   - xgboost
@@ -19,4 +19,4 @@ dependencies:
   - hdbscan
   - logomaker
   - jupyter
-prefix: /opt/anaconda3/envs/rna_env
+prefix: /opt/anaconda3/envs/rna_env_notebook

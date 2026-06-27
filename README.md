@@ -32,6 +32,11 @@ Directory of notebooks, python and shell scripts for feature extraction and deci
 
 Directory of notebooks, python and shell scripts for genome-wide prediction of intrinsic terminators with HUBtermfinder and evaluation of predictions. See README file in directory for more information.
 
+## Development & Testing
+- **Developed on**: macOS (locally)
+- **Tested on**: CentOS/RHEL 7 (cluster)
+- **Compatible with**: macOS (Tahoe 26.5.1), Linux (x86_64, ARM64)
+
 ## Python dependencies
 
 Dependencies for jupyter notebooks are compiled in notebook_environment.yml. Dependencies for terminator feature extraction and HUBfinder predictions are compiled in environment.yml in the decision_tree_models directory.
@@ -39,5 +44,5 @@ Dependencies for jupyter notebooks are compiled in notebook_environment.yml. Dep
 ## Running the Notebooks
 
 1. 'conda env create -f notebook_environment.yml'
-2. 'conda activate rna_env
+2. 'conda activate rna_env_notebook
 3. 'jupyter notebook'

@@ -7,7 +7,7 @@
 
 module load bedtools
 
-INPUT_DIR="../Data_reference_files"
+INPUT_DIR="../../Data_reference_files"
 
 # Loop through specific file types
 for file in "$INPUT_DIR"/*_preds.bed; do
