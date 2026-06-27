@@ -37,12 +37,39 @@ Directory of notebooks, python and shell scripts for genome-wide prediction of i
 - **Tested on**: CentOS/RHEL 7 (cluster)
 - **Compatible with**: macOS (Tahoe 26.5.1), Linux (x86_64, ARM64)
 
-## Python dependencies
+## Installation
 
-Dependencies for jupyter notebooks are compiled in notebook_environment.yml. Dependencies for terminator feature extraction and HUBfinder predictions are compiled in environment.yml in the decision_tree_models directory.
+### Requirements
 
-## Running the Notebooks
+This software requires:
+- Python 3.11
+- Conda or Miniconda
+- other dependencies collected in .yml files
 
-1. 'conda env create -f notebook_environment.yml'
-2. 'conda activate rna_env_notebook
-3. 'jupyter notebook'
+### Clone the repository
+
+```bash
+git clone https://github.com/RNAbob/termHUB.git
+cd termHUB
+```
+
+### Python dependencies
+
+Dependencies for jupyter notebooks are compiled in notebook_environment.yml. Dependencies for terminator feature extraction and HUBfinder predictions are compiled in environment.yml.
+
+### Build rnaenv
+
+```bash
+conda install -c conda-forge mamba -y
+conda config --set channel_priority strict
+mamba env create -f environment.yml
+```
+This environment will be activated within shell scripts.
+
+### Running the Notebooks
+
+```bash
+conda env create -f notebook_environment.yml
+conda activate rna_env_notebook
+jupyter notebook
+```

@@ -1,0 +1,13 @@
+# environment.yml
+name: rnaenv
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python=3.10
+  - pandas=2.3.3
+  - biopython=1.86
+  - scikit-learn=1.7.2
+  - joblib=1.5.3
+  - viennarna=2.7.2
+  - xgboost=3.1.2
