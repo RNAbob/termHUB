@@ -17,6 +17,7 @@ sbatch term_finder_minus.sh
 - Use gff_to_bed.sh to convert a .gff of gene annotations from your chosen genome into .beds of gene and after gene regions.
 - Use pred_map.sh to map predictions to gene or after gene regions. Output will be in the mapping_results directory.
 - Use the terminator_mapping_analysis.ipynb notebook to calculate prediction rates for gene and after gene regions.
+- Use pr_thresh_sweep.sh with HUBfinder .bedgraph outputs (predicted TE at every site in genome) and a chosen ground truth for terminators in the genome (3'-end mapped peaks from Rend-seq of C.crescentus are used as an example) to generate precision-recall and F1 score-threshold curves. Output is a .csv file that can be used with pr_curves.ipynb to plot curves.
 
 ## Rend seq peak evaluation
 - Use the prediction_3end_compare.ipynb notebook, prediciton_peak_nearest_neighbor.sh shell script, and provided files from C. crescentus (in Data_reference_files) to find nearest neighbor Rend seq 3'-end mapped peaks for all predictions.
