@@ -19,7 +19,6 @@ def libnormcluster(wig, anchor, output):
         comment='#',
         sep='\s+',
         header=None,
-        skiprows=2,
         names=['term','position', 'value']
         )
     df = df[['term', 'position', 'value']].set_index('term')
@@ -51,6 +50,12 @@ def libnormcluster(wig, anchor, output):
                 cumsum = np.cumsum(termval[::-1])[::-1][0:19]
                 TE_list = list(termreg / np.where(cumsum == 0, 1, cumsum))
                 records.append((i, TE_list))
+
+            #site-specific TE    
+            elif output == 'TE_full':
+                cumsum = np.cumsum(termval[::-1])[::-1]
+                TE_list = list(termval / np.where(cumsum == 0, 1, cumsum))
+                records.append((i, TE_list))
                 
             #normalized reads (fraction of max value)
             elif output=='reads':
@@ -69,7 +74,7 @@ def libnormcluster(wig, anchor, output):
                        index=[r[0] for r in records]
                        )
 
-    if output=='reads' or output=='rawreads':
+    if output=='reads' or output=='rawreads' or output=='TE_full':
         return Sumdf
     else:
         Sumdf.columns = [-9, -8, -7, -6, -5, -4, -3, -2, -1, 
@@ -85,7 +90,6 @@ def libstatcalc(wig, anchor, anchor2):
         comment='#',
         sep='\s+',
         header=None,
-        skiprows=2,
         names=['term','position', 'value']
         )
     df = df[['term', 'position', 'value']].set_index('term')
@@ -98,7 +102,7 @@ def libstatcalc(wig, anchor, anchor2):
         sub_df = df.loc[i].set_index('position')
         total = sub_df['value'].tolist()
         termval = sub_df.loc[range(anchor - 9, anchor + 10), 'value'].tolist()
-        if sum(total) > 0:
+        if sum(total) > 50:
             dh = list(chain.from_iterable(
                 [v] * int(c) for v, c in zip(range(-9, 10), termval) if int(c) > 0
                 ))
