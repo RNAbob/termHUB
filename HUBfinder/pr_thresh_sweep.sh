@@ -16,8 +16,8 @@ python -c "import sys; import RNA; print('Python:', sys.executable); print('RNA:
 module load bedtools
 
 srun --ntasks 1 python pr_threshold_sweep_v2.py \
-    --plus_TE ../../Data_reference_files/cc_plus_hub.bedgraph \
-    --minus_TE ../../Data_reference_files/cc_minus_hub.bedgraph \
+    --plus_TE ../../Data_reference_files/cc_plus_hub.bedgraph.gz \
+    --minus_TE ../../Data_reference_files/cc_minus_hub.bedgraph.gz \
     --thresh_regions ../../Data_reference_files/cc_thresh_regions_rend.bed \
     --tp_bed ../../Data_reference_files/cc_rend_peaks.bed \
     --window_size_TE 4 \
